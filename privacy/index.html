@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Campfire Focus</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="/">
+        <span class="brand-badge">🔥</span>
+        <span>Campfire Focus</span>
+      </a>
+      <nav class="top-nav">
+        <a href="/support/">Support</a>
+        <a class="active" href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/refunds/">Refunds</a>
+        <a href="/delete-account/">Delete Data</a>
+      </nav>
+    </header>
+
+    <main class="card">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 10, 2026 · Developer: NutsNBoltz</p>
+
+      <p>
+        Campfire Focus ("we", "our", or "us") is designed as a local-first focus timer.
+        This Privacy Policy explains what information the app stores on your device, what is synced to our cloud services, and how you can control or permanently delete your data.
+      </p>
+
+      <h2>1. Data Stored Locally on Your Device</h2>
+      <ul>
+        <li><strong>Focus history &amp; analytics:</strong> Daily focus minutes, completed session counts, streaks, embers, focus categories, and daily goal history stored locally in Hive / SharedPreferences.</li>
+        <li><strong>Preferences:</strong> Language selection, audio channel volumes, notification toggles, haptics, and break timer duration.</li>
+        <li><strong>Cached media &amp; quotes:</strong> Downloaded lofi audio tracks and localized focus quotes cached locally for offline playback.</li>
+      </ul>
+
+      <h2>2. Data Synced to Cloud Services (Supabase)</h2>
+      <p>
+        To power friend codes, friend requests, and friend leaderboards, Campfire Focus creates an anonymous account identifier via <strong>Supabase</strong> (no email address or password is required to use the app) and stores:
+      </p>
+      <ul>
+        <li><strong>Profile info you choose:</strong> Display name, bio, avatar selection, cosmetic title, 6-character friend code, onboarding goals/preferences, Pro status flag, and whether you are currently focusing.</li>
+        <li><strong>Aggregated focus stats:</strong> Daily focus minutes, session counts, streaks, and weekly/all-time totals used to display your profile card and friend leaderboard rankings.</li>
+        <li><strong>Social connections:</strong> Friend requests and accepted friendships between user IDs.</li>
+      </ul>
+      <p>
+        You can hide individual stat cards or showcase metrics from friends anytime inside your in-app Profile privacy settings.
+      </p>
+
+      <h2>3. Subscriptions &amp; Payments (RevenueCat, Apple, Google)</h2>
+      <p>
+        Campfire Pro subscriptions are processed exclusively by the <strong>Apple App Store</strong> or <strong>Google Play</strong>.
+        We use <strong>RevenueCat</strong> to verify your subscription entitlement using your anonymous app user ID.
+        We never see, collect, or store your credit card number, billing address, or payment credentials.
+      </p>
+
+      <h2>4. Audio &amp; Quote Delivery</h2>
+      <p>
+        When online, Campfire Focus may fetch lofi music tracks from Cloudflare R2 storage and quote decks from GitHub.
+        These standard HTTP requests do not transmit your personal profile or focus history.
+      </p>
+
+      <h2>5. Notifications</h2>
+      <p>
+        All focus reminders, daily goal alerts, and session completion alerts are scheduled locally on your device. You can disable any notification category at any time in Settings or your device OS settings.
+      </p>
+
+      <h2>6. Data Sharing &amp; Selling</h2>
+      <p>
+        We <strong>do not sell</strong> your personal data and we <strong>do not serve third-party ads</strong>.
+        Your data is shared only with the infrastructure providers strictly needed to operate the app (Supabase for cloud sync/social features, RevenueCat for subscription verification, and Apple/Google for billing).
+      </p>
+
+      <h2>7. Data Retention &amp; Permanent Deletion</h2>
+      <p>
+        You may reset your focus statistics anytime via <em>Settings → Reset Progress</em>, or permanently delete your entire cloud account (profile, daily stats, friendships) and local data at any time via <em>Settings → Delete Account &amp; Data</em>.
+        You may also request deletion by email — see our <a href="/delete-account/">Delete Account &amp; Data</a> page for details.
+      </p>
+
+      <h2>8. Children's Privacy</h2>
+      <p>
+        Campfire Focus is not directed to children under 13 (or the applicable digital consent age in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal data, contact us and we will promptly delete it.
+      </p>
+
+      <h2>9. Your Rights (GDPR / CCPA / International)</h2>
+      <p>
+        Depending on your jurisdiction, you have the right to access, correct, export, or delete your personal data. Because Campfire Focus uses anonymous identifiers, you can exercise deletion directly in-app or email us with your 6-character Friend Code.
+      </p>
+
+      <h2>10. Changes &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy as the app evolves; the effective date at the top will reflect the latest revision.
+        Questions? Email <a href="mailto:campfirefocus.support@gmail.com">campfirefocus.support@gmail.com</a>.
+      </p>
+    </main>
+
+    <footer>
+      © 2026 NutsNBoltz · Campfire Focus · <a href="/">Home</a>
+    </footer>
+  </div>
+</body>
+</html>
